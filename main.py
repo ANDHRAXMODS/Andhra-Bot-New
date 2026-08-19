@@ -14,7 +14,9 @@ def home():
     return "Andhra X Mods Bot 24/7 Active లో ఉంది!"
 
 def run_web():
-    web_app.run(host='0.0.0.0', port=8080)
+    # Render ఇచ్చే PORT ని Auto గా తీసుకుంటుంది
+    port = int(os.environ.get("PORT", 8080))
+    web_app.run(host='0.0.0.0', port=port)
 
 def keep_alive():
     t = Thread(target=run_web)
@@ -22,8 +24,8 @@ def keep_alive():
     t.start()
 
 # --- 1. మీ వివరాలు ---
-# కొత్త టోకెన్ ఇక్కడ అప్‌డేట్ చేయబడింది
-BOT_TOKEN = os.getenv("BOT_TOKEN", "8774559490:AAFNXFPlV1zApBprSNgqj0wB86Wr2mpQNEU")
+# Render Environment Variable నుండి టోకెన్ తీసుకుంటుంది
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 ADMIN_ID = 8444863668                                       # Admin Telegram ID
 UPI_ID = "krishnavarapu@fam"                                 # FamPay UPI ID
 PAYEE_NAME = "krishna varapu siva naga manikanta"           # మీ పేరు
@@ -172,4 +174,4 @@ if __name__ == "__main__":
     
     print("Andhra X Mods Bot 24/7 నిరంతరంగా రన్ అవుతోంది...")
     app.run_polling()
-      
+    
