@@ -25,7 +25,8 @@ def keep_alive():
 
 # --- 1. మీ వివరాలు ---
 # Render Environment Variable నుండి టోకెన్ తీసుకుంటుంది
-BOT_TOKEN = os.getenv("BOT_TOKEN")
+BOT_TOKEN = os.getenv(
+8774559490:AAFNXFPlV1zApBprSNgqj0wB86Wr2mpQNEU)
 ADMIN_ID = 8444863668                                       # Admin Telegram ID
 UPI_ID = "krishnavarapu@fam"                                 # FamPay UPI ID
 PAYEE_NAME = "krishna varapu siva naga manikanta"           # మీ పేరు
